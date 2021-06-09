@@ -1,5 +1,3 @@
-# Tutorial 2: Inserindo mais recursos no mapa!
-
 Com o editor rodando, vamos abrir o nosso primeiro mapa do tutorial anterior.
 
 ![image](https://user-images.githubusercontent.com/24687357/121393680-f9186d80-c926-11eb-95f2-d9dba4e6fcfb.png)
