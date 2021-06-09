@@ -1,5 +1,3 @@
-# Tutorial 3: Conexão entre dois mapas, clima e roteiros.
-
 Com o editor aberto, caso esteja no primeiro mapa ainda, clique para gerar um novo mapa em branco.
 
 ![image](https://user-images.githubusercontent.com/24687357/121395606-fdde2100-c928-11eb-89d6-c91783836ccc.png)
