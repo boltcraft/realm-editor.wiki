@@ -4,4 +4,4 @@
 
 [Tutorial 2: Inserindo mais recursos no mapa!](https://github.com/boltcraft/realm-editor/wiki/Tutorial-2:-Inserindo-mais-recursos-no-mapa!)
 
-[Tutorial 3: Conexão entre dois mapas, clima e roteiros.]()
+[Tutorial 3: Conexão entre dois mapas, clima e roteiros.](https://github.com/boltcraft/realm-editor/wiki/Tutorial-3:-Conex%C3%A3o-entre-dois-mapas,-clima-e-roteiros.)
