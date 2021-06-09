@@ -1,5 +1,3 @@
-# Tutorial 1: Criando seu primeiro mapa
-
 Para começar a criar o nosso primeiro mapa, com o editor aberto, selecione a paleta de terreno e selecione uma textura de sua preferência.
 
 ![image](https://user-images.githubusercontent.com/24687357/121364477-33c1dc00-c90e-11eb-8808-e7a110885c2a.png)
