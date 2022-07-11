@@ -1,1 +1,1 @@
-# Triggers Guide
+# Triggers Manual
