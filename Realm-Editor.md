@@ -1,6 +1,6 @@
 # First Steps
 
-[1 / 3 - Creating your First Map](https://github.com/boltcraft/realm-editor/wiki/Tutorial-1:-Criando-seu-primeiro-mapa)
+[1 / 3 - Creating your First Map](https://github.com/boltcraft/realm-editor/wiki/Tutorial-1:-Creating-your-first-map)
 
 [2 / 3 - Inserting more resources](https://github.com/boltcraft/realm-editor/wiki/Tutorial-2:-Inserindo-mais-recursos-no-mapa!)
 
