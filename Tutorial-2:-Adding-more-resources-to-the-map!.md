@@ -58,7 +58,10 @@ Adicionando mais gramas e flores:
 
 O resultado da nova versão do mapa de testes:
 
-
 ![img-14](https://user-images.githubusercontent.com/24687357/178367245-4b3d3eef-5e0e-4a70-add0-782ecbeceaaf.png)
 
+#
 
+[>> Continue to Part 3 / 3](https://github.com/boltcraft/realm-editor/wiki/Tutorial-3:-Connection-between-two-maps,-weather-and-scripts)
+
+[Return to Wiki](https://github.com/boltcraft/realm-editor/wiki/realm-editor)
