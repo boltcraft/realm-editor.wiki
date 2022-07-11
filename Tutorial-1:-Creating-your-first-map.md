@@ -102,4 +102,6 @@ If all goes well, the map will load normally.
 
 #
 
+[>> Continue to Part 2 / 3](https://github.com/boltcraft/realm-editor/wiki/Tutorial-2:-Adding-more-resources-to-the-map!)
+
 [Return to Wiki](https://github.com/boltcraft/realm-editor/wiki/realm-editor)
