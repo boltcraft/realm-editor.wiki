@@ -18,65 +18,65 @@ VERSION 1.00
 
 ## [Keywords](#Keywords)
 [stats](#stats)<br>
-[value-condition](#)<br>
-[player-id](#)<br>
-[game-event](#)<br>
-[alliance](#)<br>
-[add](#)<br>
-[attribute](#)<br>
-[menu-name](#)<br>
-[shapes](#)<br>
+[value-condition](#value-condition)<br>
+[player-id](#player-id)<br>
+[game-event](#game-event)<br>
+[alliance](#alliance)<br>
+[add](#add)<br>
+[attribute](#attribute)<br>
+[menu-name](#menu-name)<br>
+[shapes](#shapes)<br>
 
-## [Events](#)
-[initialization](#)<br>
-[unit-kill](#)<br>
-[unit-cast-ability](#)<br>
-[unit-use-item](#)<br>
-[region-between-units](#)<br>
-[distance-between-units](#)<br>
-[dialog-box-close](#)<br>
+## [Events](#Events)
+[initialization](#initialization)<br>
+[unit-kill](#unit-kill)<br>
+[unit-cast-ability](#unit-cast-ability)<br>
+[unit-use-item](#unit-use-item)<br>
+[region-between-units](#region-between-units)<br>
+[distance-between-units](#distance-between-units)<br>
+[dialog-box-close](#dialog-box-close)<br>
 
-## [Conditions](#)
-[game-event-check](#)<br>
-[get-game-event](#)<br>
-[unit-check-target](#)<br>
-[unit-check-stats](#)<br>
-[unit-check-target-ability-hotkey](#)<br>
-[unit-check-used-item](#)<br>
-[dialog-box-option](#)<br>
+## [Conditions](#Conditions)
+[game-event-check](#game-event-check)<br>
+[get-game-event](#get-game-event)<br>
+[unit-check-target](#unit-check-target)<br>
+[unit-check-stats](#unit-check-stats)<br>
+[unit-check-target-ability-hotkey](#unit-check-target-ability-hotkey)<br>
+[unit-check-used-item](#unit-check-used-item)<br>
+[dialog-box-option](#dialog-box-option)<br>
 
-## [Actions](#)
-[game-event-change](#)<br>
-[set-game-context](#)<br>
-[system-sleep](#)<br>
-[trigger-reset](#)<br>
-[spawn-unit](#)<br>
-[unit-edit-status](#)<br>
-[unit-edit-exp](#)<br>
-[unit-pause](#)<br>
-[unit-unpause](#)<br>
-[unit-teleport](#)<br>
+## [Actions](#Actions)
+[game-event-change](#game-event-change)<br>
+[set-game-context](#set-game-context)<br>
+[system-sleep](#system-sleep)<br>
+[trigger-reset](#trigger-reset)<br>
+[spawn-unit](#spawn-unit)<br>
+[unit-edit-status](#unit-edit-status)<br>
+[unit-edit-exp](#unit-edit-exp)<br>
+[unit-pause](#unit-pause)<br>
+[unit-unpause](#unit-unpause)<br>
+[unit-teleport](#unit-teleport)<br>
 [unit-kill](#unit-kill(action))<br>
-[unit-change-name](#)<br>
-[unit-cast-skill](#)<br>
-[unit-intelligence-range-min-change](#)<br>
-[camera-move-unit](#)<br>
-[camera-lock-hero](#)<br>
-[add-skill](#)<br>
-[add-passive](#)<br>
-[disable-skill](#)<br>
-[remove-all-skill-all](#)<br>
-[spawn-item](#)<br>
-[item-remove](#)<br>
-[spawn-merchant](#)<br>
-[merchant-remove](#)<br>
-[text-dialog](#)<br>
-[text-message-box](#)<br>
-[text-dialog-box](#)<br>
-[menu-show](#)<br>
-[add-gold-all-players](#)<br>
-[set-gold-all-players](#)<br>
-[add-special-effect](#)<br>
+[unit-change-name](#unit-change-name)<br>
+[unit-cast-skill](#unit-cast-skill)<br>
+[unit-intelligence-range-min-change](#unit-intelligence-range-min-change)<br>
+[camera-move-unit](#camera-move-unit)<br>
+[camera-lock-hero](#camera-lock-hero)<br>
+[add-skill](#add-skill)<br>
+[add-passive](#add-passive)<br>
+[disable-skill](#disable-skill)<br>
+[remove-skill-all](#remove-skill-all)<br>
+[spawn-item](#spawn-item)<br>
+[item-remove](#item-remove)<br>
+[spawn-merchant](#spawn-merchant)<br>
+[merchant-remove](#merchant-remove)<br>
+[text-dialog](#text-dialog)<br>
+[text-messagebox](#text-messagebox)<br>
+[text-dialogbox](#text-dialogbox)<br>
+[menu-show](#menu-show)<br>
+[add-gold-all-players](#add-gold-all-players)<br>
+[set-gold-all-players](#set-gold-all-players)<br>
+[add-special-effect](#add-special-effects)<br>
 
 # Keywords
 
