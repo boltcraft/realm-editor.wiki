@@ -1,3 +1,5 @@
+# **WARNING: WIKI UNDER HEAVY CONSTRUCTION - UPDATES DONE WEEKLY**
+
 # First Steps
 
 [1 / 3 - Creating your First Map](https://github.com/boltcraft/realm-editor/wiki/Tutorial-1:-Creating-your-first-map)
