@@ -28,6 +28,55 @@ VERSION 1.00
 [shapes](#)<br>
 
 ## [Events](#)
+[initialization](#)<br>
+[unit-kill](#)<br>
+[unit-cast-ability](#)<br>
+[unit-use-item](#)<br>
+[region-between-units](#)<br>
+[distance-between-units](#)<br>
+[dialog-box-close](#)<br>
+
+## [Conditions](#)
+[game-event-check](#)<br>
+[get-game-event](#)<br>
+[unit-check-target](#)<br>
+[unit-check-stats](#)<br>
+[unit-check-target-ability-hotkey](#)<br>
+[unit-check-used-item](#)<br>
+[dialog-box-option](#)<br>
+
+## [Actions](#)
+[game-event-change](#)<br>
+[set-game-context](#)<br>
+[system-sleep](#)<br>
+[trigger-reset](#)<br>
+[spawn-unit](#)<br>
+[unit-edit-status](#)<br>
+[unit-edit-exp](#)<br>
+[unit-pause](#)<br>
+[unit-unpause](#)<br>
+[unit-teleport](#)<br>
+[unit-kill](#unit-kill(action))<br>
+[unit-change-name](#)<br>
+[unit-cast-skill](#)<br>
+[unit-intelligence-range-min-change](#)<br>
+[camera-move-unit](#)<br>
+[camera-lock-hero](#)<br>
+[add-skill](#)<br>
+[add-passive](#)<br>
+[disable-skill](#)<br>
+[remove-all-skill-all](#)<br>
+[spawn-item](#)<br>
+[item-remove](#)<br>
+[spawn-merchant](#)<br>
+[merchant-remove](#)<br>
+[text-dialog](#)<br>
+[text-message-box](#)<br>
+[text-dialog-box](#)<br>
+[menu-show](#)<br>
+[add-gold-all-players](#)<br>
+[set-gold-all-players](#)<br>
+[add-special-effect](#)<br>
 
 # Keywords
 
