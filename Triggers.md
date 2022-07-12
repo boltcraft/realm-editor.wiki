@@ -109,3 +109,48 @@ Description:
 Triggers when the [target] dies.
 
 ---
+
+"event": "unit-cast-ability"
+
+Description:
+Triggers when any unit casts an ability and load the unit data in the memory for further use.
+
+---
+
+"event": "unit-use-item"
+
+Description:
+Triggers when any unit uses an active ITEM and load the unit data in the memory for further use.
+
+---
+
+"event": "region-between-units", "floatValue": [range], "unitName": "[target]"
+
+Description:
+Triggers when someone approaches from the [target], the distance between the units must be lower or equal to [range].
+
+---
+
+"event": "distance-between-units", "floatValue": [range], "unitName": "[target]"
+
+Description:
+Triggers when someone gets far away from the [target], the distance between the units must be greater or equal to [range].
+
+---
+
+"event": "dialog-box-close"
+
+Description:
+Triggers when an option of dialog box is chosen, it doesn't work with dialog box without any option.
+
+# Conditions
+
+---
+
+"condition": "game-event-check", "integerValue": [game-event]
+
+Keywords:
+[game-event](#game-event)
+
+Description:
+Check the current game event.
