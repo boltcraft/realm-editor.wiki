@@ -154,3 +154,36 @@ Keywords:
 
 Description:
 Check the current game event.
+
+---
+
+"condition": "get-game-context", "strings": [{"value": "[game-context]"}], "booleans": [{"value": [boolean]}]
+
+Default values:
+[boolean]: True
+
+Description:
+Check the current game context name are equal [game-context], the [logic] variable can be used to invert the condition requirement.
+
+---
+
+"condition": "unit-check-target", "unitName": "[target]"
+
+Description:
+Check the event target is equal to [target].
+
+---
+
+"condition": "unit-check-stats", "strings": [{"value": "[stats]"}, {"value": "[value-condition]"}, {"value": "[attribute]"}], "floats": [{"value": [value]}
+
+Default values:
+[attribute]: ""
+
+Keywords:
+[stats](#stats)
+[value-condition](#value-condition)
+
+Description:
+Check if the event target selected [status] is [value-condition] [value].
+
+If the [attribute] field isn't empty and [stats] == "attribute", the system will search for a custom attribute instead of basic status.
