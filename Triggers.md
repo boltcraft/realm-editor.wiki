@@ -689,3 +689,8 @@ If the [shapes] will be used as circle, the field [shape-width] cannot be empty 
 if [limited-time] == true, the field [duration] cannot be empty or zero.
 
 The [texture] model should be like i.e.: "interface/tutorial-bottom-pointer-hand"
+
+---
+
+### [Return to Top](#Summary)
+### [Return to Wiki](https://github.com/boltcraft/realm-editor/wiki)
