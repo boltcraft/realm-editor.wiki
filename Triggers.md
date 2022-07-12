@@ -14,6 +14,21 @@ boltcraftgame@gmail.com
 
 VERSION 1.00
 
+# Summary
+
+## [Keywords](#Keywords)
+[stats](#stats)<br>
+[value-condition](#)<br>
+[player-id](#)<br>
+[game-event](#)<br>
+[alliance](#)<br>
+[add](#)<br>
+[attribute](#)<br>
+[menu-name](#)<br>
+[shapes](#)<br>
+
+## [Events](#)
+
 # Keywords
 
 ## stats
@@ -96,49 +111,63 @@ if [attribute] == true then all the incoming [stats] will become attributes name
 
 ---
 
-"event": "initialization"
+### initialization
+
+`"event": "initialization"`
 
 Description:
 Triggers at the stage start.
 
 ---
 
-"event": "unit-kill", "unitName": "[target]"
+### unit-kill
+
+`"event": "unit-kill", "unitName": "[target]"`
 
 Description:
 Triggers when the [target] dies.
 
 ---
 
-"event": "unit-cast-ability"
+### unit-cast-ability
+
+`"event": "unit-cast-ability"`
 
 Description:
 Triggers when any unit casts an ability and load the unit data in the memory for further use.
 
 ---
 
-"event": "unit-use-item"
+### unit-use-item
+
+`"event": "unit-use-item"`
 
 Description:
 Triggers when any unit uses an active ITEM and load the unit data in the memory for further use.
 
 ---
 
-"event": "region-between-units", "floatValue": [range], "unitName": "[target]"
+### region-between-units
+
+`"event": "region-between-units", "floatValue": [range], "unitName": "[target]"`
 
 Description:
 Triggers when someone approaches from the [target], the distance between the units must be lower or equal to [range].
 
 ---
 
-"event": "distance-between-units", "floatValue": [range], "unitName": "[target]"
+### distance-between-units
+
+`"event": "distance-between-units", "floatValue": [range], "unitName": "[target]"`
 
 Description:
 Triggers when someone gets far away from the [target], the distance between the units must be greater or equal to [range].
 
 ---
 
-"event": "dialog-box-close"
+### dialog-box-close
+
+`"event": "dialog-box-close"`
 
 Description:
 Triggers when an option of dialog box is chosen, it doesn't work with dialog box without any option.
@@ -147,7 +176,9 @@ Triggers when an option of dialog box is chosen, it doesn't work with dialog box
 
 ---
 
-"condition": "game-event-check", "integerValue": [game-event]
+### game-event-check
+
+`"condition": "game-event-check", "integerValue": [game-event]`
 
 Keywords:
 [game-event](#game-event)
@@ -157,7 +188,9 @@ Check the current game event.
 
 ---
 
-"condition": "get-game-context", "strings": [{"value": "[game-context]"}], "booleans": [{"value": [boolean]}]
+### get-game-context
+
+`"condition": "get-game-context", "strings": [{"value": "[game-context]"}], "booleans": [{"value": [boolean]}]`
 
 Default values:
 [boolean]: True
@@ -167,14 +200,18 @@ Check the current game context name are equal [game-context], the [logic] variab
 
 ---
 
-"condition": "unit-check-target", "unitName": "[target]"
+### unit-check-target
+
+`"condition": "unit-check-target", "unitName": "[target]"`
 
 Description:
 Check the event target is equal to [target].
 
 ---
 
-"condition": "unit-check-stats", "strings": [{"value": "[stats]"}, {"value": "[value-condition]"}, {"value": "[attribute]"}], "floats": [{"value": [value]}
+### unit-check-stats
+
+`"condition": "unit-check-stats", "strings": [{"value": "[stats]"}, {"value": "[value-condition]"}, {"value": "[attribute]"}], "floats": [{"value": [value]}`
 
 Default values:
 [attribute]: ""
@@ -190,21 +227,27 @@ If the [attribute] field isn't empty and [stats] == "attribute", the system will
 
 ---
 
-"condition": "unit-check-target-ability-hotkey", "integers": [{"value": [hotkey]}]
+### unit-check-target-ability-hotkey
+
+`"condition": "unit-check-target-ability-hotkey", "integers": [{"value": [hotkey]}]`
 
 Description:
 Check if the hotkey of event target last used ability is equal to [hotkey].
 
 ---
 
-"condition": "unit-check-used-item", "strings": [{"value": "[item]"}]
+### unit-check-used-item
+
+`"condition": "unit-check-used-item", "strings": [{"value": "[item]"}]`
 
 Description:
 Check if the name of event target last used item is equal to [item].
 
 ---
 
-"condition": "dialog-box-option", "integers": [{"value": [dialog-id]}, {"value": [dialog-option-index]}]
+### dialog-box-option
+
+`"condition": "dialog-box-option", "integers": [{"value": [dialog-id]}, {"value": [dialog-option-index]}]`
 
 Description:
 Check the dialog box option selected.
@@ -213,7 +256,9 @@ Check the dialog box option selected.
 
 ---
 
-"action" : "game-event-change", "integerValue": [game-event]
+### game-event-change
+
+`"action" : "game-event-change", "integerValue": [game-event]`
 
 Keywords:
 [game-event](#game-event)
@@ -223,28 +268,36 @@ Change the current game event.
 
 ---
 
-"action" : "set-game-context", "strings": [{"value" : "[game-context]"}]
+### set-game-context
+
+`"action" : "set-game-context", "strings": [{"value" : "[game-context]"}]`
 
 Description:
 Change the current game context.
 
 ---
 
-"action" : "system-sleep", "floatValue": [time]
+### system-sleep
+
+`"action" : "system-sleep", "floatValue": [time]`
 
 Description:
 Make the current running script wait [time] second(s).
 
 ---
 
-"action" : "trigger-reset"
+### trigger-reset
+
+`"action" : "trigger-reset"`
 
 Description:
 Make the entire trigger able to be activated again.
 
 ---
 
-"action" : "spawn-unit", "integers": [{"value": [position-x]}, {"value": [position-y]}, {"value": [group]}], "strings": [{"value" : "[unit-type]"}, {"value": "[alliance]"}, {"value": "[unit-name], {"value": "[item-drop]"}], "booleans": [{"value": [summoned]}]
+### spawn-unit
+
+`"action" : "spawn-unit", "integers": [{"value": [position-x]}, {"value": [position-y]}, {"value": [group]}], "strings": [{"value" : "[unit-type]"}, {"value": "[alliance]"}, {"value": "[unit-name], {"value": "[item-drop]"}], "booleans": [{"value": [summoned]}]`
 
 Default values:
 [summoned]: False
@@ -263,7 +316,9 @@ Creates a unit at position x,y.
 
 ---
 
-{"action" : "unit-edit-status", "strings": [{"value" : "[unit-name]"}, {"value" : "[stats]"}], "floats": [{"value": [value]}], "booleans": [{"value": [attribute]}, {"value": [add]}]}
+### unit-edit-status
+
+`{"action" : "unit-edit-status", "strings": [{"value" : "[unit-name]"}, {"value" : "[stats]"}], "floats": [{"value": [value]}], "booleans": [{"value": [attribute]}, {"value": [add]}]}`
 
 Keywords:
 [stats](#stats)
@@ -279,7 +334,9 @@ Negative values allowed.
 
 ---
 
-"action" : "unit-edit-exp", "strings": [{"value" : "[unit-name]"}], "integers": [{"value": [value]}], "booleans": [{"value": [add]}]
+### unit-edit-exp
+
+`"action" : "unit-edit-exp", "strings": [{"value" : "[unit-name]"}], "integers": [{"value": [value]}], "booleans": [{"value": [add]}]`
 
 Keywords:
 [add](#add)
@@ -289,42 +346,54 @@ Change the [unit-name] experience points to [value].
 
 ---
 
-"action" : "unit-pause", "floats": [{"value" : [value]}], "strings": [{"value" : "[unit-name]"}]
+### unit-pause
+
+`"action" : "unit-pause", "floats": [{"value" : [value]}], "strings": [{"value" : "[unit-name]"}]`
 
 Description:
 Pauses the [unit-name] for [value] second(s).
 
 ---
 
-"action" : "unit-unpause", "strings": [{"value" : "[unit-name]"}]
+### unit-unpause
+
+`"action" : "unit-unpause", "strings": [{"value" : "[unit-name]"}]`
 
 Description:
 Set the [unit-name] pause time to 0.
 
 ---
 
-"action" : "unit-teleport", "strings": [{"value" : "[unit-name]"}], "floats": [{"value" : [position-x]}, {"value" : [position-y]}]
+### unit-teleport
+
+`"action" : "unit-teleport", "strings": [{"value" : "[unit-name]"}], "floats": [{"value" : [position-x]}, {"value" : [position-y]}]`
 
 Description:
 Teleports the [unit-name] to position equal [position-x], [position-y].
 
 ---
 
-"action" : "unit-kill", "strings": [{"value" : "[unit-name]"}]
+### unit-kill(action)
+
+`"action" : "unit-kill", "strings": [{"value" : "[unit-name]"}]`
 
 Description:
 Kills the [unit-name].
 
 ---
 
-"action" : "unit-change-name", "strings": [{"value" : "[unit-name]"}, {"value" : "[unit-new-name]"}]
+### unit-change-name
+
+`"action" : "unit-change-name", "strings": [{"value" : "[unit-name]"}, {"value" : "[unit-new-name]"}]`
 
 Description:
 Change the [unit-name] name to [unit-new-name].
 
 ---
 
-"action" : "unit-cast-skill", "strings": [{"value" : "[unit-name]"}, {"value" : "[unit-name-target]"}, {"value": "[ability]"}, {"value": "[animation-name]"}
+### unit-cast-skill
+
+`"action" : "unit-cast-skill", "strings": [{"value" : "[unit-name]"}, {"value" : "[unit-name-target]"}, {"value": "[ability]"}, {"value": "[animation-name]"}`
 
 Default values:
 [animation-name] = ""
@@ -334,28 +403,36 @@ The [unit-name] casts the [ability] at [unit-name-target] position using [animat
 
 ---
 
-"action" : "unit-intelligence-range-min-change", "unitName": "[unit-name]", "floatValue": [range]
+### unit-intelligence-range-min-change
+
+`"action" : "unit-intelligence-range-min-change", "unitName": "[unit-name]", "floatValue": [range]`
 
 Description:
 Change the [unit-name] minimum range to attack someone to [range].
 
 ---
 
-"action" : "camera-move-unit", "unitName": "[unit-name]"
+### camera-move-unit
+
+`"action" : "camera-move-unit", "unitName": "[unit-name]"`
 
 Description:
 Move the player's camera to the [unit-name].
 
 ---
 
-"action" : "camera-lock-hero", "activated": [boolean]
+### camera-lock-hero
+
+`"action" : "camera-lock-hero", "activated": [boolean]`
 
 Description:
 Set the camera locked to hero as [boolean].
 
 ---
 
-"action" : "add-skill", "strings": [{"value" : "[unit-name]"}, {"value": "[skill]"}]
+### add-skill
+
+`"action" : "add-skill", "strings": [{"value" : "[unit-name]"}, {"value": "[skill]"}]`
 
 Description:
 Add the [skill] to [unit-name].
@@ -366,7 +443,9 @@ The [skill] path must be i.e.: "linear/firebomb"
 
 ---
 
-"action" : "add-passive", "strings": [{"value" : "[unit-name]"}, {"value": "[passive]"}]
+### add-passive
+
+`"action" : "add-passive", "strings": [{"value" : "[unit-name]"}, {"value": "[passive]"}]`
 
 Description:
 Add the [passive] to [unit-name].
@@ -377,7 +456,9 @@ The [passive] path must be i.e.: "thornmail"
 
 ---
 
-"action" : "disable-skill", "strings": [{"value" : "[unit-name]"}, {"value": "[skill]"}]
+### disable-skill
+
+`"action" : "disable-skill", "strings": [{"value" : "[unit-name]"}, {"value": "[skill]"}]`
 
 Description:
 Disable the [skill] of [unit-name].
@@ -386,21 +467,25 @@ The [skill] path must be i.e.: "firebomb"
 
 ---
 
-"action" : "remove-skill-all", "strings": [{"value" : "[unit-name]"}]
+### remove-skill-all
+
+`"action" : "remove-skill-all", "strings": [{"value" : "[unit-name]"}]`
 
 Description:
 Remove all skills of [unit-name].
 
 ---
 
-"action" : "remove-passive-all", "strings": [{"value" : "[unit-name]"}]
+`"action" : "remove-passive-all", "strings": [{"value" : "[unit-name]"}]`
 
 Description:
 Remove all passives of [unit-name].
 
 ---
 
-"action" : "spawn-item", "unitName": "[unit-name]", "strings": [{"value" : "[item]"}], "floats": [{"value": [position-x]}, {"value": [position-y]}]
+### spawn-item
+
+`"action" : "spawn-item", "unitName": "[unit-name]", "strings": [{"value" : "[item]"}], "floats": [{"value": [position-x]}, {"value": [position-y]}]`
 
 Default values:
 [unit-name]: ""
@@ -414,14 +499,18 @@ The [item] path must be like i.e.: "items/permanents/anska-helmet"
 
 ---
 
-"action" : "spawn-item", "strings": [{"value" : "[item]"}]
+### spawn-item
+
+`"action" : "spawn-item", "strings": [{"value" : "[item]"}]`
 
 Description:
 Remove the [item] from the stage, it can be picked or not.
 
 ---
 
-"action" : "spawn-merchant", "integers": [{"value": [position-x]}, {"value": [position-y]}], "strings": [{"value" : "[merchant]"}]}
+### spawn-merchant
+
+`"action" : "spawn-merchant", "integers": [{"value": [position-x]}, {"value": [position-y]}], "strings": [{"value" : "[merchant]"}]}`
 
 Description:
 Spawn the [merchant] type at [position-x], [position-y].
@@ -430,7 +519,9 @@ The [merchant] path must be like i.e.: "merchants/stores/ability/store-tutorial"
 
 ---
 
-"action" : "merchant-remove", "strings": [{"value": "[merchant-name]"}]
+### merchant-remove
+
+`"action" : "merchant-remove", "strings": [{"value": "[merchant-name]"}]`
 
 Description:
 Remove the merchant on the map equal [merchant-name].
@@ -439,7 +530,9 @@ The [merchant-name] must be like i.e.: "store-passive"
 
 ---
 
-"action" : "text-dialog", "unitName": "[unit-name]", "strings": [{"value" : "[hud-character]"}, {"value" : "[hud-character-quote]"}, {"value" : "[special-option]"}]
+### text-dialog
+
+`"action" : "text-dialog", "unitName": "[unit-name]", "strings": [{"value" : "[hud-character]"}, {"value" : "[hud-character-quote]"}, {"value" : "[special-option]"}]`
 
 Default values:
 [special-option]: ""
@@ -454,11 +547,13 @@ The [hud-character-quote] field should be like i.e.: "WELCOME"
 
 ---
 
-"action" : "text-messagebox", "strings": [{"value" : "[hud-title-group]"}, {"value" : "[hud-title]"}, {"value" : "[hud-description-group]"}, {"value" : "[hud-description]"}, {"value" : "[hud-icon]"]
+### text-messagebox
+
+`"action" : "text-messagebox", "strings": [{"value" : "[hud-title-group]"}, {"value" : "[hud-title]"}, {"value" : "[hud-description-group]"}, {"value" : "[hud-description]"}, {"value" : "[hud-icon]"]`
 
 or
 
-"action" : "text-messagebox", "strings": [{"value" : "[hud-title]"}, {"value" : "[hud-description]"}, {"value" : "[hud-icon]"]
+`"action" : "text-messagebox", "strings": [{"value" : "[hud-title]"}, {"value" : "[hud-description]"}, {"value" : "[hud-icon]"]`
 
 Default values:
 [hud-icon]: ""
@@ -472,7 +567,9 @@ Example of usage: "strings": [{"value" : "MAIN-MENU"}, {"value" : "INFO-CAPTION"
 
 ---
 
-{"action" : "text-dialogbox", "integers": [{"value" : [dialog-id]}], "strings": [{"value" : "[unit-name]"}, {"value" : "[hud-title-group]"}, {"value" : "[hud-title]"}, {"value" : "[hud-description-group]"}, {"value" : "[hud-description]"}]}
+### text-dialogbox
+
+`{"action" : "text-dialogbox", "integers": [{"value" : [dialog-id]}], "strings": [{"value" : "[unit-name]"}, {"value" : "[hud-title-group]"}, {"value" : "[hud-title]"}, {"value" : "[hud-description-group]"}, {"value" : "[hud-description]"}]}`
 
 Description:
 Creates a dialog box changing the game to cinematic mode. 
@@ -481,7 +578,9 @@ It also has possibility to add dialog options, and they can be caught using [dia
 
 ---
 
-"action" : "menu-show", "strings": [{"value" : "[menu-name]"}]
+### menu-show
+
+`"action" : "menu-show", "strings": [{"value" : "[menu-name]"}]`
 
 Keywords:
 [menu-name](#menu-name)
@@ -491,21 +590,27 @@ Show the current [menu-name].
 
 ---
 
-"action" : "add-gold-all-players", "integerValue": [value]
+### add-gold-all-players
+
+`"action" : "add-gold-all-players", "integerValue": [value]`
 
 Description:
 Add gold amount by [value] for all players.
 
 ---
 
-"action" : "set-gold-all-players", "integerValue": [value]
+### set-gold-all-players
+
+`"action" : "set-gold-all-players", "integerValue": [value]`
 
 Description:
 Set the gold of all players by [value].
 
 ---
 
-"action" : "add-special-effect", "strings": [{"value": "[texture]/[shapes]"}, {"value": "[sound]"}, {"value": "[animation]"}, {"value": "[unit-name]"}], "integers": [{"value": [red]},{"value": [green]},{"value": [blue]},{"value": [alpha]}], "floats": [{"value": [position-x]}, {"value": [position-y]}, {"value": [angle]}, {"value": [scale]}, {"value": [duration]}, "value": [shape-width]}, "value": [shape-height]}], "booleans": [{"value": [behind]}, {"value": [fade]}, {"value": [limited-time]}, {"value": [hud-canvas]}]
+### add-special-effect
+
+`"action" : "add-special-effect", "strings": [{"value": "[texture]/[shapes]"}, {"value": "[sound]"}, {"value": "[animation]"}, {"value": "[unit-name]"}], "integers": [{"value": [red]},{"value": [green]},{"value": [blue]},{"value": [alpha]}], "floats": [{"value": [position-x]}, {"value": [position-y]}, {"value": [angle]}, {"value": [scale]}, {"value": [duration]}, "value": [shape-width]}, "value": [shape-height]}], "booleans": [{"value": [behind]}, {"value": [fade]}, {"value": [limited-time]}, {"value": [hud-canvas]}]`
 
 Default values:
 [sound]: ""
