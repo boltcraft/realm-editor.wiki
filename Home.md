@@ -13,3 +13,7 @@
 # Boltcraft
 
 [Items list](https://github.com/boltcraft/realm-editor/wiki/items-list)
+
+[Beastiary](https://github.com/boltcraft/realm-editor/wiki/beastiary)
+
+[Spellbook](https://github.com/boltcraft/realm-editor/wiki/beastiary)
