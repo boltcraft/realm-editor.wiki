@@ -1,80 +1,85 @@
-Sapphire Plated Ring
+# courtyard - 3 items
+sapphire plated ring
+smart bag
+leather boots
+gold plated ring
+novice cloak
+mask water god
 
-Smart Bag
-Leather Boots
-Gold Plated Ring
-Novice Cloak
-Mask Water God
- 
-Bronze Ring
-Copper Necklace
-Silver Necklace
-Mage Cloak
-Magicsilk Boots
-Grimoire Of Souls
-Moonstone
-Bishop Eye
- 
-Golden Talisman
-Ebony Gauntlet
-Arcane Necklace
-Golden Bracelet
-Anska Helmet
-Book Of Doom
-Amethyst Bracelet
-Nimbus Shoes
- 
-Pearl
-Orb Of Power
-Necklace Of Glory
-Crystal Boots
-Orb Of Blood
-Crystal Helmet
-Crystal Chestplate
-Crystal Wand
- 
-Draconomicon
-Majestic Cloak
-Glass Sword
-Blackwood Chestplate
-Blackwood Helmet
-Blackwood Wand
-Blackwood Boots
-Diamond Gem
- 
-Rainbow Helmet
-Rainbow Chestplate
-Rainbow Boots
-The Black Vial
-Shield Generator
-Rocketbelt
-Sword Of Power
-Hammer Of Might
-Tome Of Time
-Archmage Cloak
- 
+# forest - 4 items
+bronze ring
+copper necklace
+silver necklace
+mage cloak
+magicsilk boots
+grimoire of souls
+moonstone
+bishop eye
+
+# freezer - 4 items
+golden talisman
+ebony gauntlet
+arcane necklace
+golden bracelet
+anska helmet
+book of doom
+amethyst bracelet
+nimbus shoes
+
+#lab - 4 items
+pearl
+orb of power
+necklace of glory
+crystal boots
+orb of blood
+crystal helmet
+crystal chestplate
+crystal wand
+
+#cave - 4 items
+draconomicon
+majestic cloak
+glass sword
+blackwood chestplate
+blackwood helmet
+blackwood wand
+blackwood boots
+diamond gem
+
+# sanctuary - 5 items
+rainbow helmet
+rainbow chestplate
+rainbow boots
+the black vial
+shield generator
+rocketbelt
+sword of power
+hammer of might
+tome of time
+archmage cloak
+
 Phylactery
 Archdruid Staff
 Ice Core
 Crimson Crown
 Madness Relic
 Chaos Scepter
- 
-Dirty Bone
-Fox Hide
-Lucky Stick
-Soulstone Shard
-Runestone
-Magical Socks
-Umbrella
-Pigskin
-Broken Mirror
-Stone Idol
-Amethyst
-Ruby
-Sapphire
-Garnet
-Malachite
-Quicksilver
-Emerald
-Quartz
+
+dirty bone
+fox hide
+lucky stick
+soulstone shard
+runestone
+magical socks
+umbrella
+pigskin
+broken mirror
+stone idol
+amethyst
+ruby
+sapphire
+garnet
+malachite
+quicksilver
+emerald
+quartz
