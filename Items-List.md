@@ -153,29 +153,93 @@ archmage cloak
 # bosses drops
 
 Phylactery
+![phylactery](https://user-images.githubusercontent.com/24687357/191635742-a0cab4ba-02ba-40f2-a845-39d739670d85.png)
+
 Archdruid Staff
+![archdruid-staff](https://user-images.githubusercontent.com/24687357/191635746-cd7146ea-f557-495d-8d38-644a3afc761f.png)
+
 Ice Core
+![ice-core](https://user-images.githubusercontent.com/24687357/191635751-6c8e8730-be79-4990-b389-39542bcd777b.png)
+
 Crimson Crown
+![crimson-crown](https://user-images.githubusercontent.com/24687357/191635765-40e426a0-6f0d-400c-851c-10f7a8422874.png)
+
 Madness Relic
+![madness-relic](https://user-images.githubusercontent.com/24687357/191635775-99441666-195b-45cd-b50e-9415fae7b45c.png)
+
 Chaos Scepter
+![chaos-scepter](https://user-images.githubusercontent.com/24687357/191635786-90b8155e-7445-421e-b451-5e6de5905956.png)
+
 
 # generic drops
 
 dirty bone
+![dirty-bone](https://user-images.githubusercontent.com/24687357/191636272-5ef2ee65-6be8-4be8-a6e7-534e025dd4bd.png)
+
 fox hide
+![fox-hide](https://user-images.githubusercontent.com/24687357/191636279-3a6fa3ba-063f-41b7-93ce-e851976da29b.png)
+
 lucky stick
+![lucky-stick](https://user-images.githubusercontent.com/24687357/191636297-7b557340-5980-4325-8c0b-283041b13990.png)
+
 soulstone shard
+![soulstone-shard](https://user-images.githubusercontent.com/24687357/191636372-33ef3f25-7f3e-4e6d-bc3e-08e418483bdf.png)
+
 runestone
+![runestone](https://user-images.githubusercontent.com/24687357/191636380-4b372911-1004-4f95-af8d-ef9f7baeb55a.png)
+
 magical socks
+![magical-socks](https://user-images.githubusercontent.com/24687357/191636387-dc03676f-88e8-48f2-aa54-1fb1897df295.png)
+
 umbrella
+![umbrella](https://user-images.githubusercontent.com/24687357/191636396-33a45f7f-a959-4ed7-aca6-e4db205b2864.png)
+
 pigskin
+![pigskin](https://user-images.githubusercontent.com/24687357/191636405-9b55c7fc-56ec-400d-8569-05182bae717e.png)
+
 broken mirror
+![broken-mirror](https://user-images.githubusercontent.com/24687357/191636420-c5426aa3-3273-4fcb-853b-24da64ea7ea7.png)
+
 stone idol
+![stone-idol](https://user-images.githubusercontent.com/24687357/191636462-1e0441e7-efc8-4465-8e50-36db0fbcf0ae.png)
+
 amethyst
+![amethyst](https://user-images.githubusercontent.com/24687357/191636470-30c4b878-85dc-4390-ae0a-16afd2a27d1d.png)
+
 ruby
+![ruby](https://user-images.githubusercontent.com/24687357/191636478-ae3ef648-442c-4208-af9a-a749d9c3a24d.png)
+
 sapphire
+![sapphire](https://user-images.githubusercontent.com/24687357/191636487-898e9243-3f4b-48d3-8adf-533cdeba8d70.png)
+
 garnet
+![garnet](https://user-images.githubusercontent.com/24687357/191636497-8e950751-4cbf-4112-9cde-ad488e0269f6.png)
+
 malachite
+![malachite](https://user-images.githubusercontent.com/24687357/191636503-6b4a590f-3fe2-4c17-b064-df9ff7aae221.png)
+
 quicksilver
+![quicksilver](https://user-images.githubusercontent.com/24687357/191636506-1c679d88-04aa-411b-9e63-2bcd98857002.png)
+
 emerald
+![emerald](https://user-images.githubusercontent.com/24687357/191636517-65220045-0013-4a8b-8fba-277fceadc6d0.png)
+
 quartz
+![quartz](https://user-images.githubusercontent.com/24687357/191636529-975c0be7-cc27-4589-aa15-902d9f1c4674.png)
+
+# special
+
+madness totem
+imprisioned soul
+castle clockwork
+sandbag
+needle tower
+fire tower
+cannon tower
+
+# removed*
+rainrose seed
+fossil dragon egg
+monolith
+
+[*]: They can be found in old save files.
