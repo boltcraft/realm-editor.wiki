@@ -230,16 +230,34 @@ quartz
 # special
 
 madness totem
+![madness-totem](https://user-images.githubusercontent.com/24687357/191636598-35dfeec7-5ec5-48cd-afa8-4646cab9952a.png)
+
 imprisioned soul
+![imprisoned-soul](https://user-images.githubusercontent.com/24687357/191636619-88d0ef34-1f9d-4576-bfbf-b7fdfdf23cfc.png)
+
 castle clockwork
+![castle-clockwork](https://user-images.githubusercontent.com/24687357/191636623-0545ad9f-8dd2-42dc-bd2c-9a6a2497901a.png)
+
 sandbag
+![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+
 needle tower
+![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+
 fire tower
+![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+
 cannon tower
+![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
 
 # removed*
 rainrose seed
+![rainrose-seed](https://user-images.githubusercontent.com/24687357/191636699-ef1661d7-e8b9-4a27-b0d3-f0a76eae007c.png)
+
 fossil dragon egg
+![fossil-dragon-egg](https://user-images.githubusercontent.com/24687357/191636720-5dbb7198-fd20-45ce-95fe-dbdb381a7489.png)
+
 monolith
+![monolith](https://user-images.githubusercontent.com/24687357/191636735-57471d62-101d-427b-88c3-728c403bef12.png)
 
 [*]: They can be found in old save files.
