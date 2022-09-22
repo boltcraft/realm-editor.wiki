@@ -1,21 +1,27 @@
 # Courtyard
 ![sapphire-plated-ring](https://user-images.githubusercontent.com/24687357/191634958-41c70396-150e-48b1-a5ef-01a18d901903.png)
 Sapphire Plated Ring
+<details><summary></summary>+50 Ability Power<br>Active: Restores energy after a brief channeling period.</details> 
 
 ![smart-bag](https://user-images.githubusercontent.com/24687357/191634986-555d8e13-7e08-404c-996b-bae55b85646e.png)
 Smart Bag
+<details><summary></summary>+100 Health Points<br>Passive: Automatically consumes potions on the bag when health/energy points are low.</details> 
 
 ![leather-boots](https://user-images.githubusercontent.com/24687357/191634990-87ad30f9-e555-4e61-b149-17e75596545e.png)
 Leather Boots
+<details><summary></summary>+35 Movement Speed </details> 
 
 ![gold-plated-ring](https://user-images.githubusercontent.com/24687357/191635030-8e042654-2dd7-423b-b182-dc925d2ef4c3.png)
 Gold Plated Ring
+<details><summary></summary>+25 Health Points<br>+25 Energy Points<br>+2 Physical Armor<br>+2 Magical Armor<br>Passive: Dealing damage several times at same enemy unit will knock it away. </details> 
 
 ![novice-cloak](https://user-images.githubusercontent.com/24687357/191635046-914095e5-129e-478a-a7e3-28da5eae2f2e.png)
 Novice Cloak
+<details><summary></summary>+75 Energy Points<br>Active: Turns the user invisible for a brief period. </details> 
 
 ![water-god-mask](https://user-images.githubusercontent.com/24687357/191635083-62e4c834-cbd9-437c-8386-3129c779c090.png)
 Mask Water God
+<details><summary></summary>+25 Ability Power<br>+50 Health Points<br>Passive: Regenerates health after a brief period without taking damage.</details>
 
 # Forest
 ![bronze-ring](https://user-images.githubusercontent.com/24687357/191635091-fa21e26f-4d91-4df5-badd-6b6a5391bc8a.png)
