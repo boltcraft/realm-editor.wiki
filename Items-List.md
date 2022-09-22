@@ -1,263 +1,261 @@
-# courtyard - 3 items
-sapphire plated ring
+# Courtyard
 ![sapphire-plated-ring](https://user-images.githubusercontent.com/24687357/191634958-41c70396-150e-48b1-a5ef-01a18d901903.png)
+Sapphire Plated Ring
 
-smart bag
 ![smart-bag](https://user-images.githubusercontent.com/24687357/191634986-555d8e13-7e08-404c-996b-bae55b85646e.png)
+Smart Bag
 
-leather boots
 ![leather-boots](https://user-images.githubusercontent.com/24687357/191634990-87ad30f9-e555-4e61-b149-17e75596545e.png)
+Leather Boots
 
-gold plated ring
 ![gold-plated-ring](https://user-images.githubusercontent.com/24687357/191635030-8e042654-2dd7-423b-b182-dc925d2ef4c3.png)
+Gold Plated Ring
 
-novice cloak
 ![novice-cloak](https://user-images.githubusercontent.com/24687357/191635046-914095e5-129e-478a-a7e3-28da5eae2f2e.png)
+Novice Cloak
 
-mask water god
 ![water-god-mask](https://user-images.githubusercontent.com/24687357/191635083-62e4c834-cbd9-437c-8386-3129c779c090.png)
+Mask Water God
 
-
-# forest - 4 items
-bronze ring
+# Forest
 ![bronze-ring](https://user-images.githubusercontent.com/24687357/191635091-fa21e26f-4d91-4df5-badd-6b6a5391bc8a.png)
+Bronze Ring
 
-copper necklace
 ![copper-necklace](https://user-images.githubusercontent.com/24687357/191635100-e6ab546f-2aec-4016-afae-cb69c6251a1a.png)
+Copper Necklace
 
-silver necklace
 ![silver-necklace](https://user-images.githubusercontent.com/24687357/191635108-61c19fba-3b69-429f-8686-cf3dca962a62.png)
+Silver Necklace
 
-mage cloak
 ![mage-cloak](https://user-images.githubusercontent.com/24687357/191635117-4e51a6c8-0577-4479-8737-b3e2d0e2b722.png)
+Mage Cloak
 
-magicsilk boots
 ![magicsilk-boots](https://user-images.githubusercontent.com/24687357/191635125-92f2f5f4-8161-42dd-838e-bdc4f637bf93.png)
+Magicsilk Boots
 
-grimoire of souls
 ![grimoire-of-souls](https://user-images.githubusercontent.com/24687357/191635137-fa9b60d4-2b02-4573-b608-a3c4b9e901a5.png)
+Grimoire of Souls
 
-moonstone
 ![moonstone](https://user-images.githubusercontent.com/24687357/191635153-4dd1cf6a-5cde-48ab-a84b-1074f1e5791a.png)
+Moonstone
 
-bishop eye
 ![bishop-eye](https://user-images.githubusercontent.com/24687357/191635165-6a0b7cb5-22af-43b5-90a5-723f105418dd.png)
+Bishop Eye
 
-# freezer - 4 items
-golden talisman
+# Freezer
 ![golden-talisman](https://user-images.githubusercontent.com/24687357/191635196-59d2b0ab-eb7d-4698-9e2b-6cbf73cf7677.png)
+Golden Talisman
 
-ebony gauntlet
 ![ebony-gauntlet](https://user-images.githubusercontent.com/24687357/191635208-6d013faf-4584-499a-87f3-68c2d3ccf1ab.png)
+Ebony Gauntlet
 
-arcane necklace
 ![arcane-necklace](https://user-images.githubusercontent.com/24687357/191635219-910cfc97-c746-4823-a19f-60b71c7aece3.png)
+Arcane Necklace
 
-golden bracelet
 ![golden-bracelet](https://user-images.githubusercontent.com/24687357/191635234-85332444-c7a7-4302-9919-5eef2e714e88.png)
+Golden Bracelet
 
-anska helmet
 ![anska-helmet](https://user-images.githubusercontent.com/24687357/191635244-48ab0e0f-cdb7-401b-8e87-f683f3a77234.png)
+Anska Helmet
 
-book of doom
 ![book-of-doom](https://user-images.githubusercontent.com/24687357/191635275-d9be7372-cb4f-435b-aea9-48b81b42ec97.png)
+Book of Doom
 
-amethyst bracelet
 ![amethyst-bracelet](https://user-images.githubusercontent.com/24687357/191635283-9664bda7-af80-4812-a1de-7422d4e00d0e.png)
+Amethyst Bracelet
 
-nimbus shoes
 ![nimbus-shoes](https://user-images.githubusercontent.com/24687357/191635297-1b6d6d34-477c-4f6e-9640-06aa7b696ebd.png)
+Nimbus Shoes
 
-# lab - 4 items
-pearl
+# Lab
 ![pearl](https://user-images.githubusercontent.com/24687357/191635356-12bf0658-7d00-45b4-b2f0-89ee18b3b7cb.png)
+Pearl
 
-orb of power
 ![orb-of-power](https://user-images.githubusercontent.com/24687357/191635373-6417ae18-f478-428f-b17f-f24ab3fe3c40.png)
+Orb of Power
 
-necklace of glory
 ![necklace-of-glory](https://user-images.githubusercontent.com/24687357/191635381-88bb47b0-f9f1-42ca-87aa-7c743d4a960a.png)
+Necklace of Glory
 
-crystal boots
-![crystal-boots](https://user-images.githubusercontent.com/24687357/191635387-8dd7fde3-1e85-4ad4-9a2a-fc4438ab0f6d.png)
-
-orb of blood
 ![orb-of-blood](https://user-images.githubusercontent.com/24687357/191635395-8633ef1f-8ce2-494d-b49c-547877101b62.png)
+Orb of Blood
 
-crystal helmet
+![crystal-boots](https://user-images.githubusercontent.com/24687357/191635387-8dd7fde3-1e85-4ad4-9a2a-fc4438ab0f6d.png)
+Crystal Boots
+
 ![crystal-helmet](https://user-images.githubusercontent.com/24687357/191635404-2611c9e3-8255-4314-820d-4837b0befe42.png)
+Crystal Helmet
 
-crystal chestplate
 ![crystal-chestplate](https://user-images.githubusercontent.com/24687357/191635409-74e02dab-ac89-417f-87e6-7d6246b9fa1d.png)
+Crystal Chestplate
 
-crystal wand
 ![crystal-wand](https://user-images.githubusercontent.com/24687357/191635419-b18acf47-4afe-43f3-be85-77b27a666d11.png)
+Crystal Wand
 
-# cave - 4 items
-draconomicon
+# Cave
 ![draconomicon](https://user-images.githubusercontent.com/24687357/191635450-63020bc8-45b3-4a1f-a848-94fbc458b495.png)
+Draconomicon
 
-majestic cloak
 ![majestic-cloak](https://user-images.githubusercontent.com/24687357/191635467-65a76f8f-264e-4c7f-a781-4b893d044918.png)
+Majestic Cloak
 
-glass sword
 ![glass-sword](https://user-images.githubusercontent.com/24687357/191635476-d464014f-0793-423c-b33f-212bee13d1d2.png)
+Glass Sword
 
-blackwood chestplate
 ![blackwood-chestplate](https://user-images.githubusercontent.com/24687357/191635483-3ca1b0f8-06b7-44a9-bd75-8e698cd1d9f7.png)
+Blackwood Chestplate
 
-blackwood helmet
 ![blackwood-helmet](https://user-images.githubusercontent.com/24687357/191635489-4e16b109-5214-4518-b3fd-c6ed530fa724.png)
+Blackwood Helmet
 
-blackwood wand
 ![blackwood-wand](https://user-images.githubusercontent.com/24687357/191635496-a328c75f-15e7-4bc7-b1fe-c2add79b10e0.png)
+Blackwood Wand
 
-blackwood boots
 ![blackwood-boots](https://user-images.githubusercontent.com/24687357/191635504-8756f04e-8175-4ae3-b06e-5266437f0e7b.png)
+Blackwood Boots
 
-diamond gem
 ![diamond-gem](https://user-images.githubusercontent.com/24687357/191635527-3da38c7b-4b6a-4cf4-9b6b-38393cb24c6d.png)
+Diamond Gem
 
-# sanctuary - 5 items
-rainbow helmet
+# Sanctuary
 ![rainbow-helmet](https://user-images.githubusercontent.com/24687357/191635579-c4987ed0-1574-4a89-9ad0-bb1572542b4c.png)
+Rainbow Helmet
 
-rainbow chestplate
 ![rainbow-chestplate](https://user-images.githubusercontent.com/24687357/191635582-faafc46f-e81a-4cef-a5f9-d88d1304d07a.png)
+Rainbow Chestplate
 
-rainbow boots
 ![rainbow-boots](https://user-images.githubusercontent.com/24687357/191635588-5fbdd67f-6f07-460a-9007-36bffed4766c.png)
+Rainbow Boots
 
-the black vial
 ![the-black-vial](https://user-images.githubusercontent.com/24687357/191635591-1e942340-9bf2-42cd-bc04-4a83f8970a8b.png)
+The Black Vial
 
-shield generator
 ![shield-generator](https://user-images.githubusercontent.com/24687357/191635614-d215b18d-ac20-4c25-9808-933b134e8295.png)
+Shield Generator
 
-rocketbelt
 ![rocketbelt](https://user-images.githubusercontent.com/24687357/191635619-cabd3079-453b-43bf-9aeb-48f453970529.png)
+Rocketbelt
 
-sword of power
 ![sword-of-power](https://user-images.githubusercontent.com/24687357/191635631-f64ebfc7-2b17-413b-b2cd-a33ee0aead93.png)
+Sword of Power
 
-hammer of might
 ![hammer-of-might](https://user-images.githubusercontent.com/24687357/191635640-6f67c560-78be-4f5b-be77-04e10645dc2d.png)
+Hammer of Might
 
-tome of time
 ![tome-of-time](https://user-images.githubusercontent.com/24687357/191635655-995db164-cd1f-4920-b84d-ee96df1bad60.png)
+Tome of Time
 
-archmage cloak
 ![archmage-cloak](https://user-images.githubusercontent.com/24687357/191635660-f0f55aa1-ef19-4381-9543-9069bd8a6922.png)
+Archmage Cloak
 
+# Bosses (Drops)
 
-# bosses drops
-
-Phylactery
 ![phylactery](https://user-images.githubusercontent.com/24687357/191635742-a0cab4ba-02ba-40f2-a845-39d739670d85.png)
+Phylactery
 
-Archdruid Staff
 ![archdruid-staff](https://user-images.githubusercontent.com/24687357/191635746-cd7146ea-f557-495d-8d38-644a3afc761f.png)
+Archdruid Staff
 
-Ice Core
 ![ice-core](https://user-images.githubusercontent.com/24687357/191635751-6c8e8730-be79-4990-b389-39542bcd777b.png)
+Ice Core
 
-Crimson Crown
 ![crimson-crown](https://user-images.githubusercontent.com/24687357/191635765-40e426a0-6f0d-400c-851c-10f7a8422874.png)
+Crimson Crown
 
-Madness Relic
 ![madness-relic](https://user-images.githubusercontent.com/24687357/191635775-99441666-195b-45cd-b50e-9415fae7b45c.png)
+Madness Relic
 
-Chaos Scepter
 ![chaos-scepter](https://user-images.githubusercontent.com/24687357/191635786-90b8155e-7445-421e-b451-5e6de5905956.png)
+Chaos Scepter
 
 
-# generic drops
+# Generic Drops
 
-dirty bone
 ![dirty-bone](https://user-images.githubusercontent.com/24687357/191636272-5ef2ee65-6be8-4be8-a6e7-534e025dd4bd.png)
+Dirty Bone
 
-fox hide
 ![fox-hide](https://user-images.githubusercontent.com/24687357/191636279-3a6fa3ba-063f-41b7-93ce-e851976da29b.png)
+Fox Hide
 
-lucky stick
 ![lucky-stick](https://user-images.githubusercontent.com/24687357/191636297-7b557340-5980-4325-8c0b-283041b13990.png)
+Lucky Stick
 
-soulstone shard
 ![soulstone-shard](https://user-images.githubusercontent.com/24687357/191636372-33ef3f25-7f3e-4e6d-bc3e-08e418483bdf.png)
+Soulstone Shard
 
-runestone
 ![runestone](https://user-images.githubusercontent.com/24687357/191636380-4b372911-1004-4f95-af8d-ef9f7baeb55a.png)
+Runestone
 
-magical socks
 ![magical-socks](https://user-images.githubusercontent.com/24687357/191636387-dc03676f-88e8-48f2-aa54-1fb1897df295.png)
+Magical Socks
 
-umbrella
 ![umbrella](https://user-images.githubusercontent.com/24687357/191636396-33a45f7f-a959-4ed7-aca6-e4db205b2864.png)
+Umbrella
 
-pigskin
 ![pigskin](https://user-images.githubusercontent.com/24687357/191636405-9b55c7fc-56ec-400d-8569-05182bae717e.png)
+Pigskin
 
-broken mirror
 ![broken-mirror](https://user-images.githubusercontent.com/24687357/191636420-c5426aa3-3273-4fcb-853b-24da64ea7ea7.png)
+Broken Mirror
 
-stone idol
 ![stone-idol](https://user-images.githubusercontent.com/24687357/191636462-1e0441e7-efc8-4465-8e50-36db0fbcf0ae.png)
+Stone Idol
 
-amethyst
 ![amethyst](https://user-images.githubusercontent.com/24687357/191636470-30c4b878-85dc-4390-ae0a-16afd2a27d1d.png)
+Amethyst
 
-ruby
 ![ruby](https://user-images.githubusercontent.com/24687357/191636478-ae3ef648-442c-4208-af9a-a749d9c3a24d.png)
+Ruby
 
-sapphire
 ![sapphire](https://user-images.githubusercontent.com/24687357/191636487-898e9243-3f4b-48d3-8adf-533cdeba8d70.png)
+Sapphire
 
-garnet
 ![garnet](https://user-images.githubusercontent.com/24687357/191636497-8e950751-4cbf-4112-9cde-ad488e0269f6.png)
+Garnet
 
-malachite
 ![malachite](https://user-images.githubusercontent.com/24687357/191636503-6b4a590f-3fe2-4c17-b064-df9ff7aae221.png)
+Malachite
 
-quicksilver
 ![quicksilver](https://user-images.githubusercontent.com/24687357/191636506-1c679d88-04aa-411b-9e63-2bcd98857002.png)
+Quicksilver
 
-emerald
 ![emerald](https://user-images.githubusercontent.com/24687357/191636517-65220045-0013-4a8b-8fba-277fceadc6d0.png)
+Emerald
 
-quartz
 ![quartz](https://user-images.githubusercontent.com/24687357/191636529-975c0be7-cc27-4589-aa15-902d9f1c4674.png)
+Quartz
 
-# special
+# Special
 
-madness totem
 ![madness-totem](https://user-images.githubusercontent.com/24687357/191636598-35dfeec7-5ec5-48cd-afa8-4646cab9952a.png)
+Madness Totem
 
-imprisioned soul
 ![imprisoned-soul](https://user-images.githubusercontent.com/24687357/191636619-88d0ef34-1f9d-4576-bfbf-b7fdfdf23cfc.png)
+Imprisioned Soul
 
-castle clockwork
 ![castle-clockwork](https://user-images.githubusercontent.com/24687357/191636623-0545ad9f-8dd2-42dc-bd2c-9a6a2497901a.png)
+Castle Clockwork
 
-sandbag
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+Sandbag
 
-needle tower
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+Needle Tower
 
-fire tower
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+Fire Tower
 
-cannon tower
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
+Cannon Tower
 
-# removed*
-rainrose seed
+# Removed*
 ![rainrose-seed](https://user-images.githubusercontent.com/24687357/191636699-ef1661d7-e8b9-4a27-b0d3-f0a76eae007c.png)
+Rainrose Seed
 
-fossil dragon egg
 ![fossil-dragon-egg](https://user-images.githubusercontent.com/24687357/191636720-5dbb7198-fd20-45ce-95fe-dbdb381a7489.png)
+Fossil Dragon Egg
 
-monolith
 ![monolith](https://user-images.githubusercontent.com/24687357/191636735-57471d62-101d-427b-88c3-728c403bef12.png)
+Monolith
 
 [*]: They can be found in old save files.
