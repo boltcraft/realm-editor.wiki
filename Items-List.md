@@ -58,10 +58,13 @@ Bishop Eye
 <details><summary></summary>+100 Health Points<br>+2 Physical Armor<br>Passive: Casting any skill will grant a temporary shield to you and nearby allies. </details> 
 
 Orb of Fire
-
-Orb of Lightning
+<details><summary></summary>+75 Ability Power<br>Passive: Dealing damage deal bonus AoE damage. </details> 
 
 Orb of Frost
+<details><summary></summary>+50 Ability Power<br>Passive: Dealing damage also slows the target. </details> 
+
+Orb of Lightning
+<details><summary></summary>+50 Ability Power<br>Passive: Dealing damage deals bonus damage and reduces target's magical armor. </details> 
 
 # Freezer
 ![golden-talisman](https://user-images.githubusercontent.com/24687357/191635196-59d2b0ab-eb7d-4698-9e2b-6cbf73cf7677.png)
@@ -132,27 +135,35 @@ Crystal Wand
 # Cave
 ![draconomicon](https://user-images.githubusercontent.com/24687357/191635450-63020bc8-45b3-4a1f-a848-94fbc458b495.png)
 Draconomicon
+<details><summary></summary>+200 Ability Power<br>+100 Energy Points<br>Active: Unleashes a cone of fire dealing damage to enemy units. </details> 
 
 ![majestic-cloak](https://user-images.githubusercontent.com/24687357/191635467-65a76f8f-264e-4c7f-a781-4b893d044918.png)
 Majestic Cloak
+<details><summary></summary>+175 Ability Power<br>+150 Energy Points<br>+1 Energy Regeneration<br>Passive: Casting skills also reduces the cooldown of all skills. </details> 
 
 ![glass-sword](https://user-images.githubusercontent.com/24687357/191635476-d464014f-0793-423c-b33f-212bee13d1d2.png)
 Glass Sword
+<details><summary></summary>+1000 Ability Power<br>Passive: Casting any skill will silence the user for a brief period. </details> 
 
 ![blackwood-chestplate](https://user-images.githubusercontent.com/24687357/191635483-3ca1b0f8-06b7-44a9-bd75-8e698cd1d9f7.png)
 Blackwood Chestplate
+<details><summary></summary>+250 Health Points<br>+2 Health Regeneration<br>+6 Physical Armor<br>+4 Magical Armor<br>Passive: Taking damage also deals damage back to enemy unit. </details> 
 
 ![blackwood-helmet](https://user-images.githubusercontent.com/24687357/191635489-4e16b109-5214-4518-b3fd-c6ed530fa724.png)
 Blackwood Helmet
+<details><summary></summary>+50 Health Points<br>+125 Energy Points<br>+1 Energy Regeneration<br>+5 Physical Armor<br>+3 Magical Armor<br>Passive: Casting skills will summon Vexes to attack your enemies. </details>
 
 ![blackwood-wand](https://user-images.githubusercontent.com/24687357/191635496-a328c75f-15e7-4bc7-b1fe-c2add79b10e0.png)
 Blackwood Wand
+<details><summary></summary>+180 Ability Power<br>+75 Energy Points<br>Passive: Dealing or taking damage from a short distance will snare the enemy unit for a brief period. </details> 
 
 ![blackwood-boots](https://user-images.githubusercontent.com/24687357/191635504-8756f04e-8175-4ae3-b06e-5266437f0e7b.png)
 Blackwood Boots
+<details><summary></summary>+45 Movement Speed<br>+75 Health Points<br>+5 Physical Armor<br>+3 Magical Armor<br>Active: Snares all enemies nearby for a brief period. </details> 
 
 ![diamond-gem](https://user-images.githubusercontent.com/24687357/191635527-3da38c7b-4b6a-4cf4-9b6b-38393cb24c6d.png)
 Diamond Gem
+<details><summary></summary>+100 Ability Power<br>+100 Health Points<br>+100 Energy Points<br>+30 Movement Speed<br>+1 Health Regeneration<br>+1 Energy Regeneration<br>+4 Physical Armor<br>+4 Magical Armor </details> 
 
 # Sanctuary
 ![rainbow-helmet](https://user-images.githubusercontent.com/24687357/191635579-c4987ed0-1574-4a89-9ad0-bb1572542b4c.png)
