@@ -307,6 +307,28 @@ Emerald
 Quartz
 <details><summary></summary>+100 Energy Points </details> 
 
+Lesser Healing Potion
+<details><summary></summary>Consumible<br>Active: Restores health points when used. </details> 
+
+Lesser Energy Potion
+<details><summary></summary>Consumible<br>Active: Restores energy points when used. </details> 
+
+Lesser Potion of Protection
+<details><summary></summary>Consumible<br>Active: Restores grants a temporary shield and bonus tenacity when used. </details> 
+
+Healing Potion
+<details><summary></summary>Consumible<br>Active: Restores health points and grants bonus health regeneration when used. </details> 
+
+Energy Potion
+<details><summary></summary>Consumible<br>Active: Restores energy points when used. </details> 
+
+Potion of Protection
+<details><summary></summary>Consumible<br>Active: Restores grants a temporary shield and bonus tenacity when used.  </details> 
+
+Gold Coin
+<details><summary></summary>Pick up to receive extra gold. </details> 
+
+
 # Special
 
 ![madness-totem](https://user-images.githubusercontent.com/24687357/191636598-35dfeec7-5ec5-48cd-afa8-4646cab9952a.png)
