@@ -24,54 +24,71 @@ Mask Water God
 <details><summary></summary>+25 Ability Power<br>+50 Health Points<br>Passive: Regenerates health after a brief period without taking damage.</details>
 
 # Forest
+
 ![bronze-ring](https://user-images.githubusercontent.com/24687357/191635091-fa21e26f-4d91-4df5-badd-6b6a5391bc8a.png)
 Bronze Ring
+<details><summary></summary>+100 Health Points<br>+15 Physical Armor<br>Passive: Taking damage several times, redues your physical armor for a brief period.</details> 
 
 ![copper-necklace](https://user-images.githubusercontent.com/24687357/191635100-e6ab546f-2aec-4016-afae-cb69c6251a1a.png)
 Copper Necklace
+<details><summary></summary>+100 Health Points<br>Passive: Taking damage grants Magical Armor for a brief period.</details> 
 
 ![silver-necklace](https://user-images.githubusercontent.com/24687357/191635108-61c19fba-3b69-429f-8686-cf3dca962a62.png)
 Silver Necklace
+<details><summary></summary>+100 Energy Points<br>Passive: Casting spells several times will grant bonus energy regeneration for a brief period. </details> 
 
 ![mage-cloak](https://user-images.githubusercontent.com/24687357/191635117-4e51a6c8-0577-4479-8737-b3e2d0e2b722.png)
 Mage Cloak
+<details><summary></summary>+75 Ability Power<br>+2 Magical Armor<br>Passive: Dealing damage reduces the energy cost of all skills for a brief period. </details> 
 
 ![magicsilk-boots](https://user-images.githubusercontent.com/24687357/191635125-92f2f5f4-8161-42dd-838e-bdc4f637bf93.png)
 Magicsilk Boots
+<details><summary></summary>+40 Movement Speed<br>+1 Magical Armor<br>Active: Mark your position, after a short delay, teleports you back to marked position. </details> 
 
 ![grimoire-of-souls](https://user-images.githubusercontent.com/24687357/191635137-fa9b60d4-2b02-4573-b608-a3c4b9e901a5.png)
 Grimoire of Souls
+<details><summary></summary>+125 Health<br>+1 Health Regeneration<br>Passive: Killing enemy units heals you. </details> 
 
 ![moonstone](https://user-images.githubusercontent.com/24687357/191635153-4dd1cf6a-5cde-48ab-a84b-1074f1e5791a.png)
 Moonstone
+<details><summary></summary>Passive: Deals bonus damage against sleeping enemies and heals yourself. </details> 
 
 ![bishop-eye](https://user-images.githubusercontent.com/24687357/191635165-6a0b7cb5-22af-43b5-90a5-723f105418dd.png)
 Bishop Eye
+<details><summary></summary>+100 Health Points<br>+2 Physical Armor<br>Passive: Casting any skill will grant a temporary shield to you and nearby allies. </details> 
 
 # Freezer
 ![golden-talisman](https://user-images.githubusercontent.com/24687357/191635196-59d2b0ab-eb7d-4698-9e2b-6cbf73cf7677.png)
 Golden Talisman
+<details><summary></summary>+125 Health Points<br>+1 Health Regeneration<br>Passive: Delay a % of damage taken. </details>
 
 ![ebony-gauntlet](https://user-images.githubusercontent.com/24687357/191635208-6d013faf-4584-499a-87f3-68c2d3ccf1ab.png)
 Ebony Gauntlet
+<details><summary></summary>+100 Ability Power<br>Passive: Dealing damage reduces target's Ability Power. </details>
 
 ![arcane-necklace](https://user-images.githubusercontent.com/24687357/191635219-910cfc97-c746-4823-a19f-60b71c7aece3.png)
 Arcane Necklace
+<details><summary></summary>+100 Energy Points<br>+1 Energy Regeneration<br>Passive: Dealing damage reduces target's magical armor. </details>
 
 ![golden-bracelet](https://user-images.githubusercontent.com/24687357/191635234-85332444-c7a7-4302-9919-5eef2e714e88.png)
 Golden Bracelet
+<details><summary></summary>+80 Ability Power<br>Passive: Dealing damage to enemy untis while knockbacking will inflincts confusion. </details>
 
 ![anska-helmet](https://user-images.githubusercontent.com/24687357/191635244-48ab0e0f-cdb7-401b-8e87-f683f3a77234.png)
 Anska Helmet
+<details><summary></summary>+100 Health Points<br>+5 Physical Armor<br>Passive: Casting abilities will grants extra health regeneration. </details>
 
 ![book-of-doom](https://user-images.githubusercontent.com/24687357/191635275-d9be7372-cb4f-435b-aea9-48b81b42ec97.png)
 Book of Doom
+<details><summary></summary>+75 Ability Power<br>+1 Energy Regeneration<br>Passive: Killing enemy untis will raise a zombie for a brief period. </details>
 
 ![amethyst-bracelet](https://user-images.githubusercontent.com/24687357/191635283-9664bda7-af80-4812-a1de-7422d4e00d0e.png)
 Amethyst Bracelet
+<details><summary></summary>Passive: Reduces the energy cost of your abilities. </details>
 
 ![nimbus-shoes](https://user-images.githubusercontent.com/24687357/191635297-1b6d6d34-477c-4f6e-9640-06aa7b696ebd.png)
 Nimbus Shoes
+<details><summary></summary>+35 Movement Speed<br>Passive: Taking damage grants extra movement speed for a brief period. </details>
 
 # Lab
 ![pearl](https://user-images.githubusercontent.com/24687357/191635356-12bf0658-7d00-45b4-b2f0-89ee18b3b7cb.png)
