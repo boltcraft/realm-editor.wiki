@@ -333,33 +333,43 @@ Gold Coin
 
 ![madness-totem](https://user-images.githubusercontent.com/24687357/191636598-35dfeec7-5ec5-48cd-afa8-4646cab9952a.png)
 Madness Totem
+<details><summary></summary>Consumible<br>Summon a Madness Totem. </details> 
 
 ![imprisoned-soul](https://user-images.githubusercontent.com/24687357/191636619-88d0ef34-1f9d-4576-bfbf-b7fdfdf23cfc.png)
 Imprisioned Soul
+<details><summary></summary>Consumible<br>Summon an Imp. </details> 
 
 ![castle-clockwork](https://user-images.githubusercontent.com/24687357/191636623-0545ad9f-8dd2-42dc-bd2c-9a6a2497901a.png)
 Castle Clockwork
+<details><summary></summary>Active: Teleport to any visited merchant. </details> 
 
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
 Sandbag
+<details><summary></summary>Consumible<br>Summon a Sandbag. </details> 
 
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
 Needle Tower
+<details><summary></summary>Consumible<br>Summon a Needle Tower. </details> 
 
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
 Fire Tower
+<details><summary></summary>Consumible<br>Summon a Fire Tower. </details> 
 
 ![box](https://user-images.githubusercontent.com/24687357/191636652-97815ec0-c9b9-4f98-a134-a71d2eadd8f0.png)
 Cannon Tower
+<details><summary></summary>Consumible<br>Summon a Cannon Tower. </details> 
 
 # Removed*
 ![rainrose-seed](https://user-images.githubusercontent.com/24687357/191636699-ef1661d7-e8b9-4a27-b0d3-f0a76eae007c.png)
 Rainrose Seed
+<details><summary></summary>+3 Health Regeneration<br>+2 Energy Regeneration </details> 
 
 ![fossil-dragon-egg](https://user-images.githubusercontent.com/24687357/191636720-5dbb7198-fd20-45ce-95fe-dbdb381a7489.png)
 Fossil Dragon Egg
+<details><summary></summary>+250 Health Points<br>+2.5 Health Regeneration </details> 
 
 ![monolith](https://user-images.githubusercontent.com/24687357/191636735-57471d62-101d-427b-88c3-728c403bef12.png)
 Monolith
+<details><summary></summary>+100 Health Points<br>+2 Physical Armor<br>+2 Magical Armor </details>
 
 [*]: They can be found in old save files.
