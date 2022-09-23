@@ -168,33 +168,43 @@ Diamond Gem
 # Sanctuary
 ![rainbow-helmet](https://user-images.githubusercontent.com/24687357/191635579-c4987ed0-1574-4a89-9ad0-bb1572542b4c.png)
 Rainbow Helmet
+<details><summary></summary>+100 Ability Power<br>+125 Health Points<br>+100 Energy Points<br>+7 Physical Armor<br>+5 Physical Armor<br>Passive: Dealing damage also fires a laser beam dealing damage to enemy units. </details> 
 
 ![rainbow-chestplate](https://user-images.githubusercontent.com/24687357/191635582-faafc46f-e81a-4cef-a5f9-d88d1304d07a.png)
 Rainbow Chestplate
+<details><summary></summary>+100 Ability Power<br>+300 Health Points<br>+125 Energy Points<br>+3 Health Regeneration<br>+8 Physical Armor<br>+6 Magical Armor<br>Passive: After taking damage richochets all incoming enemy projectiles. </details> 
 
 ![rainbow-boots](https://user-images.githubusercontent.com/24687357/191635588-5fbdd67f-6f07-460a-9007-36bffed4766c.png)
 Rainbow Boots
+<details><summary></summary>+100 Ability Power<br>+75 Health Points<br>+75 Energy Points<br>+7 Physical Armor<br>+5 Magical Armor<br>+50 Movement Speed<br>Active: Dashes forward, dealing damage and throwing enemies into the air. </details> 
 
 ![the-black-vial](https://user-images.githubusercontent.com/24687357/191635591-1e942340-9bf2-42cd-bc04-4a83f8970a8b.png)
 The Black Vial
+<details><summary></summary>Active: Restores Health Points and Energy Points when used. </details> 
 
 ![shield-generator](https://user-images.githubusercontent.com/24687357/191635614-d215b18d-ac20-4c25-9808-933b134e8295.png)
 Shield Generator
+<details><summary></summary>Active: Grants a temporary shield.<br>Passive: Dealing damage grants a temporary shield. </details> 
 
 ![rocketbelt](https://user-images.githubusercontent.com/24687357/191635619-cabd3079-453b-43bf-9aeb-48f453970529.png)
 Rocketbelt
+<details><summary></summary>Active: Bombards the area with rockets.<br>Passive: Periodically fires a rocket to the nearest enemy unit dealing damage and stun. </details> 
 
 ![sword-of-power](https://user-images.githubusercontent.com/24687357/191635631-f64ebfc7-2b17-413b-b2cd-a33ee0aead93.png)
 Sword of Power
+<details><summary></summary>+250 Ability Power<br>+125 Health Points<br>+100 Energy Points<br>Passive: Dealing damage to a melee range target also deal bonus damage. </details> 
 
 ![hammer-of-might](https://user-images.githubusercontent.com/24687357/191635640-6f67c560-78be-4f5b-be77-04e10645dc2d.png)
 Hammer of Might
+<details><summary></summary>+175 Ability Power<br>+100 Health Points<br>+125 Energy Points<br>Passive: Taking damage from melee range, will knockback the target. </details> 
 
 ![tome-of-time](https://user-images.githubusercontent.com/24687357/191635655-995db164-cd1f-4920-b84d-ee96df1bad60.png)
 Tome of Time
+<details><summary></summary>+225 Ability Power<br>+150 Energy Points<br>+2 Energy Regeneration<br>Active: Resets all skills cooldowns. </details> 
 
 ![archmage-cloak](https://user-images.githubusercontent.com/24687357/191635660-f0f55aa1-ef19-4381-9543-9069bd8a6922.png)
 Archmage Cloak
+<details><summary></summary>Passive: Drastically reduces the energy cost of all skills. </details> 
 
 # Bosses (Drops)
 
