@@ -57,6 +57,12 @@ Moonstone
 Bishop Eye
 <details><summary></summary>+100 Health Points<br>+2 Physical Armor<br>Passive: Casting any skill will grant a temporary shield to you and nearby allies. </details> 
 
+Orb of Fire
+
+Orb of Lightning
+
+Orb of Frost
+
 # Freezer
 ![golden-talisman](https://user-images.githubusercontent.com/24687357/191635196-59d2b0ab-eb7d-4698-9e2b-6cbf73cf7677.png)
 Golden Talisman
@@ -93,27 +99,35 @@ Nimbus Shoes
 # Lab
 ![pearl](https://user-images.githubusercontent.com/24687357/191635356-12bf0658-7d00-45b4-b2f0-89ee18b3b7cb.png)
 Pearl
-
-![orb-of-power](https://user-images.githubusercontent.com/24687357/191635373-6417ae18-f478-428f-b17f-f24ab3fe3c40.png)
-Orb of Power
+<details><summary></summary>+150 Ability Power<br>Active: Summon a decoy for each enemy unit nearby for a brief period. </details> 
 
 ![necklace-of-glory](https://user-images.githubusercontent.com/24687357/191635381-88bb47b0-f9f1-42ca-87aa-7c743d4a960a.png)
 Necklace of Glory
+<details><summary></summary>+125 Ability Power<br>Active: Drastically reduces the Ability Power of all enemy units nearby for a brief period. </details> 
+
+![orb-of-power](https://user-images.githubusercontent.com/24687357/191635373-6417ae18-f478-428f-b17f-f24ab3fe3c40.png)
+Orb of Power
+<details><summary></summary>+500 Ability Power<br>-10 Physical Armor<br>-10 Magical Armor</details> 
 
 ![orb-of-blood](https://user-images.githubusercontent.com/24687357/191635395-8633ef1f-8ce2-494d-b49c-547877101b62.png)
 Orb of Blood
+<details><summary></summary>Active: Converts part of your Health Points into Energy Points.<br>Passive: Grants minor lifesteal.  </details> 
 
 ![crystal-boots](https://user-images.githubusercontent.com/24687357/191635387-8dd7fde3-1e85-4ad4-9a2a-fc4438ab0f6d.png)
 Crystal Boots
+<details><summary></summary>+45 Movement Speed<br>+4 Physical Armor<br>+2 Magical Armor<br>Active: Bounces forward. </details> 
 
 ![crystal-helmet](https://user-images.githubusercontent.com/24687357/191635404-2611c9e3-8255-4314-820d-4837b0befe42.png)
 Crystal Helmet
+<details><summary></summary>+125 Energy Points<br>+1 Energy Regeneration<br>+4 Physical Armor<br>+2 Magical Armor<br>Passive: Taking damage from melee distance blinds the nearby enemy units. </details> 
 
 ![crystal-chestplate](https://user-images.githubusercontent.com/24687357/191635409-74e02dab-ac89-417f-87e6-7d6246b9fa1d.png)
 Crystal Chestplate
+<details><summary></summary>+200 Health Points<br>+1.5 Health Regeneration<br>+5 Physical Armor<br>+3 Magical Armor<br>Passive: Absorbs part of incoming damage periodically. </details> 
 
 ![crystal-wand](https://user-images.githubusercontent.com/24687357/191635419-b18acf47-4afe-43f3-be85-77b27a666d11.png)
 Crystal Wand
+<details><summary></summary>+150 Ability Power<br>+50 Energy Points<br>Passive: Dealing damage creates a blast dealing bonus AoE damage. </details> 
 
 # Cave
 ![draconomicon](https://user-images.githubusercontent.com/24687357/191635450-63020bc8-45b3-4a1f-a848-94fbc458b495.png)
