@@ -210,78 +210,102 @@ Archmage Cloak
 
 ![phylactery](https://user-images.githubusercontent.com/24687357/191635742-a0cab4ba-02ba-40f2-a845-39d739670d85.png)
 Phylactery
+<details><summary></summary>+75 Ability Power<br>+50 Energy Points<br>Passive: Converts part of damage dealt into energy points. </details> 
 
 ![archdruid-staff](https://user-images.githubusercontent.com/24687357/191635746-cd7146ea-f557-495d-8d38-644a3afc761f.png)
 Archdruid Staff
+<details><summary></summary>+75 Ability Power<br>+75 Health Points<br>+75 Energy Points<br>Passive: Deal bonus damage against stunned enemies. </details> 
 
 ![ice-core](https://user-images.githubusercontent.com/24687357/191635751-6c8e8730-be79-4990-b389-39542bcd777b.png)
 Ice Core
+<details><summary></summary>+100 Ability Power<br>+50 Health Points<br>+50 Energy Points<br>+5 Physical Armor<br>+5 Magical Armor<br>Passive: Taking damage several times will grant extra armor to user and slow the nearby enemy units for a brief period. </details> 
 
 ![crimson-crown](https://user-images.githubusercontent.com/24687357/191635765-40e426a0-6f0d-400c-851c-10f7a8422874.png)
 Crimson Crown
+<details><summary></summary>+400 Health Points<br>Passive: Taking fatal damage will kill a random ally unit nearby and heals the user to prevent the eminent death. </details> 
 
 ![madness-relic](https://user-images.githubusercontent.com/24687357/191635775-99441666-195b-45cd-b50e-9415fae7b45c.png)
 Madness Relic
+<details><summary></summary>+150 Ability Power<br>+100 Energy<br>+1 Energy Regeneration<br>Active: Summon a madness totem. </details> 
 
 ![chaos-scepter](https://user-images.githubusercontent.com/24687357/191635786-90b8155e-7445-421e-b451-5e6de5905956.png)
 Chaos Scepter
+<details><summary></summary>+450 Ability Power<br>Active: Confuses all enemy units nearby. </details> 
 
 
 # Generic Drops
 
 ![dirty-bone](https://user-images.githubusercontent.com/24687357/191636272-5ef2ee65-6be8-4be8-a6e7-534e025dd4bd.png)
 Dirty Bone
+<details><summary></summary>+1 Health Regeneration </details> 
 
 ![fox-hide](https://user-images.githubusercontent.com/24687357/191636279-3a6fa3ba-063f-41b7-93ce-e851976da29b.png)
 Fox Hide
+<details><summary></summary>+20 Movement Speed </details> 
 
 ![lucky-stick](https://user-images.githubusercontent.com/24687357/191636297-7b557340-5980-4325-8c0b-283041b13990.png)
 Lucky Stick
+<details><summary></summary>+30 Ability Power </details> 
 
 ![soulstone-shard](https://user-images.githubusercontent.com/24687357/191636372-33ef3f25-7f3e-4e6d-bc3e-08e418483bdf.png)
 Soulstone Shard
+<details><summary></summary>+0.5 Energy Regeneration </details> 
 
 ![runestone](https://user-images.githubusercontent.com/24687357/191636380-4b372911-1004-4f95-af8d-ef9f7baeb55a.png)
 Runestone
+<details><summary></summary>+50 Health Points </details> 
 
 ![magical-socks](https://user-images.githubusercontent.com/24687357/191636387-dc03676f-88e8-48f2-aa54-1fb1897df295.png)
 Magical Socks
+<details><summary></summary>+10 Movement Speed<br>+1 Magical Armor </details> 
 
 ![umbrella](https://user-images.githubusercontent.com/24687357/191636396-33a45f7f-a959-4ed7-aca6-e4db205b2864.png)
 Umbrella
+<details><summary></summary>+25 Energy Points<br>+1 Magical Armor </details> 
 
 ![pigskin](https://user-images.githubusercontent.com/24687357/191636405-9b55c7fc-56ec-400d-8569-05182bae717e.png)
 Pigskin
+<details><summary></summary>+25 Health Points<br>+1 Physical Armor </details> 
 
 ![broken-mirror](https://user-images.githubusercontent.com/24687357/191636420-c5426aa3-3273-4fcb-853b-24da64ea7ea7.png)
 Broken Mirror
+<details><summary></summary>+50 Energy Points </details> 
 
 ![stone-idol](https://user-images.githubusercontent.com/24687357/191636462-1e0441e7-efc8-4465-8e50-36db0fbcf0ae.png)
 Stone Idol
+<details><summary></summary>+25 Health Points<br>+25 Energy points </details> 
 
 ![amethyst](https://user-images.githubusercontent.com/24687357/191636470-30c4b878-85dc-4390-ae0a-16afd2a27d1d.png)
 Amethyst
+<details><summary></summary>+60 Ability Power </details> 
 
 ![ruby](https://user-images.githubusercontent.com/24687357/191636478-ae3ef648-442c-4208-af9a-a749d9c3a24d.png)
 Ruby
+<details><summary></summary>+75 Health<br>+2 Physical Armor </details> 
 
 ![sapphire](https://user-images.githubusercontent.com/24687357/191636487-898e9243-3f4b-48d3-8adf-533cdeba8d70.png)
 Sapphire
+<details><summary></summary>+50 Energy Points<br>+2 Magical Armor </details> 
 
 ![garnet](https://user-images.githubusercontent.com/24687357/191636497-8e950751-4cbf-4112-9cde-ad488e0269f6.png)
 Garnet
+<details><summary></summary>+75 Health Points<br>+75 Energy Points </details> 
 
 ![malachite](https://user-images.githubusercontent.com/24687357/191636503-6b4a590f-3fe2-4c17-b064-df9ff7aae221.png)
 Malachite
+<details><summary></summary>+75 Health Points<br>+3 Physical Armor </details> 
 
 ![quicksilver](https://user-images.githubusercontent.com/24687357/191636506-1c679d88-04aa-411b-9e63-2bcd98857002.png)
 Quicksilver
+<details><summary></summary>+30 Movement Speed<br>+2 Physical Armor </details> 
 
 ![emerald](https://user-images.githubusercontent.com/24687357/191636517-65220045-0013-4a8b-8fba-277fceadc6d0.png)
 Emerald
+<details><summary></summary>+150 Health Points </details> 
 
 ![quartz](https://user-images.githubusercontent.com/24687357/191636529-975c0be7-cc27-4589-aa15-902d9f1c4674.png)
 Quartz
+<details><summary></summary>+100 Energy Points </details> 
 
 # Special
 
